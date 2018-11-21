@@ -33,23 +33,12 @@ Publications are representations of articles, research outputs, datasets, etc. I
 See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbThlE-4bdpLZTu74zjvzXw3D1GyozrsEBc/edit#gid=0
 
 ## Topics (Concepts)
-Topics are subject areas or concepts. Works, grants, or departments may be associated with a Topic. Agents may have a research area that is a Topic.
+Topics are subject areas or concepts. Works (Publications) may be associated with a Topic in our current implementation. Future implementations can have Grants, Departments, or Agents with a research area that is a Topic. 
 
-* **Sources**: Web of Science, Profiles
-* **Types**: 
-  * Top level / generic: Topic: http://www.w3.org/2008/05/skos#Concept
+* **Current Sources**: Web of Science
+* **Proposed / Future Sources**: Profiles
 
-Field | Predicate | Expected Data Type | Cardinality | Definition
------ | --------- | ------------------ | ----------- | ----------
-@type | rdf:type  | URI from list above | [1,n]      |  Type of the resource.
-label | skos:prefLabel, rdfs:label | string-literal | [1,1] | Primary label for the Concept. 
-alternate labels | skos:altLabel | string-literal | [0,n] | Alternative labels for the Concept.
-broader than | skos:broader | Concept URI | [0,n] | Broader concepts (within a scheme).
-narrower than | skos:narrower | Concept URI | [0,n] | Narrower concepts (within a scheme).
-vocabulary source | skos:inScheme | skos:ConceptScheme URI | [0,n] | Vocabulary or scheme the concept is in (e.g. MESH Headings, LCCN, AAT, etc.)
-identifier | dcterms:identifier | IRI | [1,n] | Identifier for the resource. May be from multiple sources.
-sameAs     | owl:sameAs | URI | [0,n] | Other Concepts (identified via URIs) that are the same as this resource.
-scope note | skos:scopeNote | string-literal | [0,1] | Note describing the scope and definition of the Concept.
+See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbThlE-4bdpLZTu74zjvzXw3D1GyozrsEBc/edit#gid=160661200
 
 ## Agents
 
