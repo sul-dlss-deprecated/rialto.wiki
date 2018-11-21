@@ -46,33 +46,10 @@ Agents are some sort of actor involved in creating works or projects, or in supp
 
 ### Persons
 
-* **Sources**: CAP Profiles API (Stanford Affiliates scholarly record type info), Stanford LDAP, ORCID, ISNI
-* **Types**: 
-  * Top level / generic: Agent: http://xmlns.com/foaf/0.1/Agent
-  * Top level / generic: Person: http://xmlns.com/foaf/0.1/Person 
-  * Student: http://vivoweb.org/ontology/core#Student
-  * Faculty: http://vivoweb.org/ontology/core#FacultyMember
-  * Faculty Emeritus: http://vivoweb.org/ontology/core#EmeritusFaculty
-  * Non-Academic: http://vivoweb.org/ontology/core#NonAcademic
-  * Non-Faculty Academic: http://vivoweb.org/ontology/core#NonFacultyAcademic
+* **Current Sources**: CAP Profiles API (Stanford Affiliates scholarly record type info)
+* **Proposed / Future Sources**: Stanford LDAP, ORCID, ISNI
 
-Field   | Predicate        | Expected Data Type    | Cardinality | Definition
-------- | ---------------- | --------------------- | ----------- | ----------
-@type   | rdf:type  | URI from list above | [1,n]      |  Type of the resource.
-orcid   | vivo:orcidId | String | [0,1] | The researchers ORCID
-about   | vivo:overview    | string-literal        | [0,n]       | About the Agent.
-address | vcard:hasAddress | URI for vcard:Address | [0,1]       | Address for the Agent.
-advisor | vivo:relatedBy vivo:AdvisingRelationship vivo:relates; obo:RO_000053 vivo:AdvisorRole | URI for foaf:Agent | [0,n] | Advisor of the person.
-country | dcterms:spatial  | URI for country in address | [0,n]  | Normalized country the Agent resides or is based in.
-department | vivo:relatedBy vivo:Position vivo:relates foaf:Organization | URI for foaf:Organization | [0,n] | Organization, at department level, that the person works (or has worked) for.
-email address | vcard:hasEmail | string literal | [0,n] | Email address for the individual.
-PI of | vivo:relatedBy vivo:Grant | URI for vivo:Grant | [0,n] | Grant the person is currently PI or has been PI for.
-funded by (grant) | vivo:hasFundingVehicle | Grant URI | [0,n] | Grant (or contract) providing funding for the Agent (or their Position).
-institutional affiliation | vivo:relatedBy vivo:Position vivo:relates foaf:Organization obo:BFO_0000050 foaf:Organization | URI for foaf:Organization | [0,n] | Organization, at institution level, that the person works (or has worked) for.
-full name | vcard:fn | String Literal | [1,1] | Full name of the person (some sort of preferred label for the entity).
-name | vcard:hasName | URI for vcard:Name | [1,1] | Name (broken into data property components) for the person.
-hasResearchArea | vivo:hasResearchArea | URI for skos:Concept | [0,n] | Topical area the person does research on or in.
-role(s) / job(s) | vivo:relatedBy vivo:Position | URI for vivo:Position | [0,n] | Position or job the person currently holds or previously held.
+See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbThlE-4bdpLZTu74zjvzXw3D1GyozrsEBc/edit#gid=1733749800
 
 ### Organizations
   * Top level / generic: Agent: http://xmlns.com/foaf/0.1/Agent
