@@ -50,6 +50,16 @@ WHERE {
 }
 ```
 
+## Drop a named graph
+
+For example, to delete all data about grants:
+
+```sparql
+CLEAR GRAPH <http://sul.stanford.edu/rialto/graphs/stanford_grants>
+```
+
+Note: `CLEAR GRAPH` is equivalent to `DROP GRAPH`.
+
 ## Wipe all data
 
 **WARNING: This will delete every triple in the store.**
