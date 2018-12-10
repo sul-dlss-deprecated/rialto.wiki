@@ -57,20 +57,6 @@ See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbTh
 
 See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbThlE-4bdpLZTu74zjvzXw3D1GyozrsEBc/edit#gid=588004613
 
-### Groups
-  * Top level / generic: Agent: http://xmlns.com/foaf/0.1/Agent
-  * Top level / generic: Group: http://xmlns.com/foaf/0.1/Group
-  * Committee: http://vivoweb.org/ontology/core#Committee
-  * Team: http://vivoweb.org/ontology/core#Team
-
-Field   | Predicate        | Expected Data Type    | Cardinality | Definition
-------- | ---------------- | --------------------- | ----------- | ----------
-@type   | rdf:type  | URI from list above | [1,n]      |  Type of the resource.
-institution | obo:BFO_0000050 foaf:Organization | URI for foaf:Organization | [0,n] | Organization this organization is a part of.
-name | skos:prefLabel, rdfs:label | string literal | [1,1] | Primary name for the Organization.
-alternate name | skos:altLabel | string literal | [0,n] | Alternate names for the Organization.
-abbreviation | vivo:abbrevation | string literal | [0,n] | Abbreviated names for the Organization.
-
 ## Grants
 
 Grants are awards for some project(s) or work(s), usually attached to one or more lead agents (PIs) whether people or departments, and awarded or funded by an organization or agency.
