@@ -57,6 +57,13 @@ See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbTh
 
 See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbThlE-4bdpLZTu74zjvzXw3D1GyozrsEBc/edit#gid=588004613
 
+### Groups 
+
+* **Current Sources**: None.
+* **Proposed / Future Sources**: Unknown (can stand in for special ETD readers, advising, and collaboration relationships when encountered)
+
+See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbThlE-4bdpLZTu74zjvzXw3D1GyozrsEBc/edit#gid=2140388180
+
 ## Grants
 
 Grants are awards for some project(s) or work(s), usually attached to one or more lead agents (PIs) whether people or departments, and awarded or funded by an organization or agency.
