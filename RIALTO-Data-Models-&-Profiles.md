@@ -10,8 +10,6 @@ Table of Contents
     * [Groups](#groups)
   * [Grants](#grants)
 * [Source Mappings](#source-mappings)
-  * [Named Graphs](#named-graphs)
-  * [Namespaces & Schemas](#namespaces--schemas)
   * [Organizations (Profiles) mapping](#organizations-profiles-mapping)
   * [Grants (SeRA) Mapping](#grants-sera-mapping)
 
@@ -73,30 +71,6 @@ Grants are awards for some project(s) or work(s), usually attached to one or mor
 See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbThlE-4bdpLZTu74zjvzXw3D1GyozrsEBc/edit#gid=1293850766
 
 # Source Mappings
-
-## Named Graphs
-
-Create one named graph per data source.
-
-## Namespaces & Schemas
-
-* RIALTO namespace base (not resolvable): http://sul.stanford.edu/rialto/
-* Organizations NS: `agents/orgs/`
-* People NS: `agents/people/`
-* Publications NS: `publications/`
-* Concepts NS: `concepts/`
-* Grants NS: `grants/`
-* Context nodes:
-  * `context/addresses/`
-  * `context/names/`
-  * `context/positions/`
-  * `context/relationships/`
-  * `context/roles/`
-* External:
-  * VIVO = Namespace("http://vivoweb.org/ontology/core#")
-  * OBO = Namespace("http://purl.obolibrary.org/obo/")
-  * VCARD = Namespace("http://www.w3.org/2006/vcard/ns#")
-  * RDF, FOAF, SKOS, RDFS, DCTERMS
 
 ## Organizations (Profiles) mapping
 
