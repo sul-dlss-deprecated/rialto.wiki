@@ -9,7 +9,6 @@ Table of Contents
     * [Organizations](#organizations)
     * [Groups](#groups)
   * [Grants](#grants)
-  * [Projects](#projects)
 * [Source Mappings](#source-mappings)
   * [Named Graphs](#named-graphs)
   * [Namespaces & Schemas](#namespaces--schemas)
@@ -68,38 +67,10 @@ See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbTh
 
 Grants are awards for some project(s) or work(s), usually attached to one or more lead agents (PIs) whether people or departments, and awarded or funded by an organization or agency.
 
-* **Sources**: Web of Science (funding agency string / grant number in metadata), SERA (not done yet)
-* **Types**: 
-  * Top level / generic: http://vivoweb.org/ontology/core#Grant
+* **Current Sources**: Web of Science, SERA
+* **Proposed / Future Sources**: 
 
-Field        | Predicate     | Expected Data Type | Cardinality | Definition
------------- | ------------- | ------------------ | ----------- | ----------
-@type        | rdf:type  | URI from list above | [1,n]      |  Type of the resource.
-Grant Name   | skos:prefLabel, rdfs:label | string-literal     | [1,1]       | Name or title of the grant. 
-Abstract     | vivo:abstract | string-literal     | [1,1]       | Description or abstract of the grant. 
-Funds        | vivo:fundingVehicleFor | URI for vivo:Position, foaf:Agent, or bibo:Document | [0,n] | What has been funded by the Grant.
-Grant Amount | vivo:totalAwardAmount | decimal-literal? | [0,1] | Amount awarded by the Grant.
-Principal Investigator | vivo:relates vivo:PrincipalInvestigatorRole obo:RO_0000052 foaf:Person | URI for foaf:Person | [1,n] | Principal Investigator for the grant.
-Administered By | vivo:relates vivo:AdminRole obo:RO_0000052 foaf:Organization | URI for foaf:Organization | [1,n] | Administrating Organization for the grant's funds.
-Funded By    | vivo:assignedBy | URI for foaf:Organization | [1,n] | Funding Organization for the grant.
-Start Date   | frapo:hasStartDate | datetime literal | [0,1] | Date the Grant support / funding starts.
-End Date     | frapo:hasEndDate   | datetime literal | [0,1] | Date the Grant support / funding ends.
-Award Date   | frapo:hasAwardDate | date literal     | [1,1] | Date the Grant was awarded.
-
-## Projects
-
-Projects here are research projects that are funded by grants or institutions, worked on by agents, and may produce multiple works. 
-
-* **Sources**: SERA (not done yet)
-* **Types**: 
-  * Top level / generic: Project: http://xmlns.com/foaf/0.1/Project
-
-Field           | Predicate     | Expected Data Type | Cardinality | Definition
---------------- | ------------- | ------------------ | ----------- | ----------
-Title           | dcterms:title | string-literal     | [1,1] | Title for the project. 
-Alternate title | dcterms:alternative | string-literal | [0,n] | Alternative title(s) for the project. 
-Start Date   | frapo:hasStartDate | datetime literal | [0,1] | Date the Project starts.
-End Date     | frapo:hasEndDate   | datetime literal | [0,1] | Date the Project ends.
+See the MAP & mapping here: https://docs.google.com/spreadsheets/d/1cgSsJfa9lbThlE-4bdpLZTu74zjvzXw3D1GyozrsEBc/edit#gid=1293850766
 
 # Source Mappings
 
