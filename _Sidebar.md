@@ -40,14 +40,11 @@
 - [Web App Setup](https://github.com/sul-dlss-labs/rialto-webapp/wiki/Setup-instructions)
 - [Design Library](/sul-dlss/rialto/wiki/Web-App-Design-Library)
 
-### RIALTO Combine
+### RIALTO Combine (ETL)
 - [Combine Data Sources](/sul-dlss/rialto/wiki/RIALTO-Combine-Data-Sources)
   - [Data Source Issues](/sul-dlss/rialto/wiki/Data-Sources-and-Issues-with-Data)
 - [Data Mappings](https://github.com/sul-dlss/rialto/wiki/RIALTO-Data-Models-&-Profiles#source-mappings)
 - [Load Procedure](https://github.com/sul-dlss-labs/rialto-etl/wiki/RIALTO-Combine-Load-Procedure)
-
-### RIALTO ETL
-
 - [Starting and monitoring ETL jobs](/sul-dlss/rialto/wiki/Starting-and-Monitoring-ETL-Jobs)
 
 # Staging / Production
