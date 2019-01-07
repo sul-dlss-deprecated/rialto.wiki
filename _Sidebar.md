@@ -46,6 +46,7 @@
 - [Data Mappings](https://github.com/sul-dlss/rialto/wiki/RIALTO-Data-Models-&-Profiles#source-mappings)
 - [Load Procedure](https://github.com/sul-dlss-labs/rialto-etl/wiki/RIALTO-Combine-Load-Procedure)
 - [Starting and monitoring ETL jobs](/sul-dlss/rialto/wiki/Starting-and-Monitoring-ETL-Jobs)
+- [Determining total # publications](/sul-dlss/rialto/wiki/Determining-Total-Number-Of-Publications)
 
 # Staging / Production
 
