@@ -57,6 +57,12 @@ You should now be able to SSH into your EC2 instance, provided that you've [crea
 
 Your Solr instance should now be usable. Note that lambdas should use the **private IP** for connecting, as documented in the [EC2 User Guide](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-instance-addressing.html#concepts-private-addresses).
 
+## Tunneling to Solr via Bastion
+```
+ssh -i ~/.ssh/rialto-aws-stage.pem -L 8983:ip-10-0-64-182.us-west-2.compute.internal:8983  ec2-user@ec2-34-219-128-36.us-west-2.compute.amazonaws.com
+```
+(with appropriate substitutions)
+
 Further detail:
 
 [SolrCloud AWS Tutorial](https://lucene.apache.org/solr/guide/7_4/aws-solrcloud-tutorial.html)<br/>
