@@ -1,6 +1,6 @@
 # About RIALTO
 - [RIALTO Wiki Homepage](/sul-dlss/rialto/wiki)
-- [RIALTO Use Cases](/sul-dlss/rialto/use-cases)
+- [RIALTO Use Cases](/sul-dlss/rialto/wiki/use-cases)
 - [RIALTO Architecture](https://sul-dlss.github.io/rialto/architecture)
 - [RIALTO Data Models](/sul-dlss/rialto/wiki/RIALTO-Data-Models-&amp;-Profiles)
 - [RIALTO Acceptance Criteria](https://sul-dlss.github.io/rialto/acceptance-tests)
